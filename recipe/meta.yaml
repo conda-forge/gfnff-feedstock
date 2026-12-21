@@ -10,7 +10,7 @@ source:
   sha256: 1ea7edfeac0e10552c741b512e01fe5abea8379c5132d4821c4fdc9fcbab92af
 
 build:
-  number: 0
+  number: 1
   # Force the Ninja generator: conda-build defaults CMAKE_GENERATOR to
   # "Unix Makefiles", which makes scikit-build-core skip Ninja detection and
   # never set CMAKE_MAKE_PROGRAM (there is no `make` in the build image).
